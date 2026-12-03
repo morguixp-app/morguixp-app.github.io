@@ -1,2 +1,2 @@
-# Abobra - app-ads.txt (AdMob)
+# Abroba - app-ads.txt (AdMob)
 google.com, pub-1883713651645373, DIRECT, f08c47fec0942fa0
